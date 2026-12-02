@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/Latypova_hw10/task1/File/FileEvents.txt
+/Latypova_hw10/task2/Hobby.cs
+/.gitignore
