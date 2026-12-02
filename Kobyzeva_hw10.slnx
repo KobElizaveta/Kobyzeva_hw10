@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Latypova_hw10/Latypova_hw10.csproj" />
+  <Project Path="Tumakov/Tumakov.csproj" Id="4bc642de-fba7-4c46-b45d-e16e77e768d8" />
+  <Project Path="TumakovConsole/TumakovConsole.csproj" Id="d771b0be-99c6-4437-a692-b87c1c270faf" />
+</Solution>
